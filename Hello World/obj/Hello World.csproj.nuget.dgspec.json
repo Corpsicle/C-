@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\alanb\\source\\repos\\C#\\Hello World\\Hello World.csproj": {}
+    "C:\\Users\\alanb\\source\\copilot-worktrees\\C-\\corpsicle-special-eureka\\Hello World\\Hello World.csproj": {}
   },
   "projects": {
-    "C:\\Users\\alanb\\source\\repos\\C#\\Hello World\\Hello World.csproj": {
+    "C:\\Users\\alanb\\source\\copilot-worktrees\\C-\\corpsicle-special-eureka\\Hello World\\Hello World.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\alanb\\source\\repos\\C#\\Hello World\\Hello World.csproj",
+        "projectUniqueName": "C:\\Users\\alanb\\source\\copilot-worktrees\\C-\\corpsicle-special-eureka\\Hello World\\Hello World.csproj",
         "projectName": "Hello World",
-        "projectPath": "C:\\Users\\alanb\\source\\repos\\C#\\Hello World\\Hello World.csproj",
+        "projectPath": "C:\\Users\\alanb\\source\\copilot-worktrees\\C-\\corpsicle-special-eureka\\Hello World\\Hello World.csproj",
         "packagesPath": "C:\\Users\\alanb\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\alanb\\source\\repos\\C#\\Hello World\\obj\\",
+        "outputPath": "C:\\Users\\alanb\\source\\copilot-worktrees\\C-\\corpsicle-special-eureka\\Hello World\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net8.0-windows10.0.19041.0": {
@@ -75,27 +75,27 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.NETCore.App.Runtime.win-arm64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.NETCore.App.Runtime.win-x64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.NETCore.App.Runtime.win-x86",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.Windows.SDK.NET.Ref",
@@ -103,15 +103,15 @@
             },
             {
               "name": "Microsoft.WindowsDesktop.App.Runtime.win-arm64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             },
             {
               "name": "Microsoft.WindowsDesktop.App.Runtime.win-x86",
-              "version": "[8.0.29, 8.0.29]"
+              "version": "[8.0.34, 8.0.34]"
             }
           ],
           "frameworkReferences": {
@@ -122,7 +122,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
         }
       },
       "runtimes": {
